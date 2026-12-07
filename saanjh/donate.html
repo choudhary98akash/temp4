@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sponsor a child or make a donation to Saanjh Children's Home in Jaipur. Your gift provides food, education, and a loving home.">
+  <title>Donate — Saanjh Children's Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="index.html" aria-label="Saanjh home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span class="brand-text">
+          <span class="brand-name">Saan<span>jh</span></span>
+          <span class="brand-tag">A Children's Home</span>
+        </span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="main-nav" aria-label="Primary navigation">
+        <a href="index.html" data-page="index.html">Home</a>
+        <a href="about.html" data-page="about.html">Our Story</a>
+        <a href="programs.html" data-page="programs.html">Our Programs</a>
+        <a href="stories.html" data-page="stories.html">The Children</a>
+        <a href="impact.html" data-page="impact.html">Our Impact</a>
+        <a href="volunteer.html" data-page="volunteer.html">Get Involved</a>
+        <a class="btn btn-donate nav-cta" href="donate.html" data-page="donate.html"><span class="heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><span>Donate</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container page-hero-inner">
+      <div>
+        <p class="breadcrumb reveal"><a href="index.html">Home</a> <span class="sep" aria-hidden="true">/</span> <span>Donate</span></p>
+        <p class="eyebrow reveal reveal-delay-1">Make a Gift</p>
+        <h1 class="section-heading reveal reveal-delay-2" style="font-size:clamp(2.4rem,5.5vw,4.2rem);">A small gift.<br>A <span class="accent">big</span> childhood.</h1>
+        <p class="section-lead reveal reveal-delay-3">Your generosity gives a child a safe home, warm meals, education, and the chance to dream. Every rupee goes where it matters most &mdash; to the children.</p>
+      </div>
+      <div class="page-hero-visual reveal reveal-delay-2">
+        <div class="photo soft-rect">
+          <img src="https://images.pexels.com/photos/22691323/pexels-photo-22691323.jpeg?auto=compress&cs=tinysrgb&w=1000&h=850&fit=crop" alt="Two children in traditional Indian clothing smiling joyfully." fetchpriority="high" decoding="async">
+        </div>
+        <div class="page-hero-badge">Give with <span>confidence.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container donate-layout">
+      <div class="donate-card reveal">
+        <p class="eyebrow">Sponsor a Child</p>
+        <h2>Make a gift of care</h2>
+        <p>Choose an amount or enter your own. This is a demo donation form to show how your giving experience could work.</p>
+        <form data-demo="true" data-success="Thank you for your kindness! This is a demo form &mdash; no real payment was processed.">
+          <div class="field">
+            <label>Choose an amount (INR)</label>
+            <div class="amount-options">
+              <button type="button" class="amount-btn" data-amount="500">&#8377;500</button>
+              <button type="button" class="amount-btn active" data-amount="1500">&#8377;1,500</button>
+              <button type="button" class="amount-btn" data-amount="3000">&#8377;3,000</button>
+              <button type="button" class="amount-btn" data-amount="5000">&#8377;5,000</button>
+              <button type="button" class="amount-btn" data-amount="custom">Custom</button>
+            </div>
+          </div>
+          <div class="field">
+            <label for="custom-amount">Or enter a custom amount</label>
+            <input type="number" id="custom-amount" name="amount" min="100" step="50" value="1500" placeholder="Enter amount in INR">
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="donor-name">Full name</label>
+              <input type="text" id="donor-name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="field">
+              <label for="donor-email">Email address</label>
+              <input type="email" id="donor-email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="donor-phone">Phone number (optional)</label>
+            <input type="tel" id="donor-phone" name="phone" placeholder="+91 ...">
+          </div>
+          <div class="field">
+            <label for="donor-message">A message (optional)</label>
+            <textarea id="donor-message" name="message" rows="4" placeholder="Send a note of encouragement..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-donate" style="width:100%;justify-content:center;"><span class="heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><span>Complete Donation (Demo)</span></button>
+          <p class="form-note">This is a demo form for presentation. No real payment is collected. For a live site, this would connect to a secure payment gateway (Razorpay/UPI).</p>
+          <div class="form-feedback" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="donate-aside reveal reveal-delay-1" id="ways-to-give">
+        <div class="give-card">
+          <p class="eyebrow">What Your Gift Can Do</p>
+          <h3>Every rupee matters</h3>
+          <ul class="give-list">
+            <li><span class="dot" aria-hidden="true"></span><span><span class="price">&#8377;500</span> provides nutritious meals for a child for a week.</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><span class="price">&#8377;1,500</span> covers school supplies and books for a month.</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><span class="price">&#8377;3,000</span> supports a child's education and tutoring for a month.</span></li>
+            <li><span class="dot" aria-hidden="true"></span><span><span class="price">&#8377;5,000</span> helps provide full monthly care for one child.</span></li>
+          </ul>
+        </div>
+
+        <div class="give-card">
+          <h3>Other ways to give</h3>
+          <p>You can also support Saanjh by donating supplies, sponsoring a meal, celebrating a birthday with our children, or setting up a monthly gift. <a href="contact.html" style="color:var(--terracotta);font-weight:700;">Talk to us</a> and we'll help you find the right way.</p>
+        </div>
+
+        <div class="trust-box">
+          <h3>Give with confidence</h3>
+          <p>We know trust is earned. We are committed to being open and responsible with every gift we receive.</p>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span>Registered non-profit organization</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span>80G tax benefit receipts for donors</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span>Transparent use of funds</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><span>Updates on the impact you create</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-warm">
+    <div class="container">
+      <div class="section-intro centered">
+        <p class="eyebrow eyebrow-center reveal">Questions</p>
+        <h2 class="section-heading reveal reveal-delay-1">A few things you may want to <span class="accent">know.</span></h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>How will my donation be used?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Your donation goes directly toward the children's care &mdash; including food, education, healthcare, clothing, and safe living. We keep our operations lean so the maximum reaches the children.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can I sponsor a specific child?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes. Our child sponsorship program connects you with a child's journey. You'll receive updates about their progress and the difference your support makes. Reach out through our contact page to learn more.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do you provide tax receipts?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Yes. Donations to Saanjh are eligible for tax benefits under Section 80G. We provide receipts for every contribution.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            <span>Can I donate items instead of money?</span>
+            <span class="faq-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-answer"><div class="faq-answer-inner">Absolutely. We welcome donations of books, clothes, school supplies, groceries, and hygiene items. Please contact us first so we can coordinate what's needed most.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <div class="container cta-banner-inner">
+      <div>
+        <p class="eyebrow reveal">Thank You</p>
+        <h2 class="section-heading reveal reveal-delay-1">Kindness is what makes a house <span style="font-style:italic;color:var(--marigold-soft)">a home.</span></h2>
+        <p class="section-lead reveal reveal-delay-2">Whether you give once or every month, you are part of the Saanjh family. Thank you for believing in our children.</p>
+      </div>
+      <div class="cta-banner-actions reveal reveal-delay-2">
+        <a class="btn btn-paper" href="contact.html">Contact Us</a>
+        <a class="btn btn-outline-paper" href="impact.html">See Our Impact</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Saanjh home">
+            <span class="brand-mark" aria-hidden="true">S</span>
+            <span class="brand-text">
+              <span class="brand-name">Saan<span>jh</span></span>
+              <span class="brand-tag">A Children's Home</span>
+            </span>
+          </a>
+          <p class="footer-about">Saanjh is a children's home in Jaipur, India. We provide love, safety, education, and a true sense of belonging to children who need it most.</p>
+          <div class="footer-socials" aria-label="Social links">
+            <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"/></svg></a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Our Home</h4><ul class="footer-links"><li><a href="about.html">Our Story</a></li><li><a href="programs.html">Our Programs</a></li><li><a href="stories.html">The Children</a></li><li><a href="impact.html">Our Impact</a></li></ul></div>
+        <div class="footer-col"><h4>Get Involved</h4><ul class="footer-links"><li><a href="donate.html">Sponsor a Child</a></li><li><a href="donate.html#ways-to-give">Ways to Give</a></li><li><a href="volunteer.html">Volunteer</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+        <div class="footer-col"><h4>Visit Us</h4><ul class="footer-links footer-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Saanjh Children's Home<br>Vaishali Nagar, Jaipur<br>Rajasthan 302021, India</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg><span>+91 98765 43210</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 6-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><span>hello@saanjh.home</span></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Saanjh Children's Home. Made with care for every child.</p>
+        <div class="footer-bottom-links"><a href="contact.html">Contact</a><a href="donate.html">Donate</a></div>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
