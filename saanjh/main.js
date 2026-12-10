@@ -25,7 +25,7 @@
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
     nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeNav));
-    window.addEventListener('resize', () => { if (window.innerWidth > 980) closeNav(); });
+    window.addEventListener('resize', () => { if (window.innerWidth > 1080) closeNav(); });
   }
 
   // Active nav link

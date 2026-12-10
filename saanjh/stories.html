@@ -4,138 +4,159 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Meet the children of Saanjh. Real stories of hope, courage, and new beginnings from our children's home in Jaipur, India.">
+  <meta name="theme-color" content="#171233">
   <title>The Children — Saanjh Children's Home</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header" id="site-header">
     <div class="container nav-bar">
       <a class="brand" href="index.html" aria-label="Saanjh home">
-        <span class="brand-mark" aria-hidden="true">S</span>
-        <span class="brand-text">
-          <span class="brand-name">Saan<span>jh</span></span>
-          <span class="brand-tag">A Children's Home</span>
+        <span class="brand-sun" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="16" cy="16" r="5"/><path d="M16 2v3M16 27v3M2 16h3M27 16h3M6.1 6.1l2.2 2.2M23.7 23.7l2.2 2.2M25.9 6.1l-2.2 2.2M8.3 23.7l-2.2 2.2"/></svg>
         </span>
+        <span class="brand-word">saanjh</span>
       </a>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
       <nav class="nav-links" id="main-nav" aria-label="Primary navigation">
         <a href="index.html" data-page="index.html">Home</a>
-        <a href="about.html" data-page="about.html">Our Story</a>
-        <a href="programs.html" data-page="programs.html">Our Programs</a>
-        <a href="stories.html" data-page="stories.html">The Children</a>
-        <a href="impact.html" data-page="impact.html">Our Impact</a>
-        <a href="volunteer.html" data-page="volunteer.html">Get Involved</a>
-        <a class="btn btn-donate nav-cta" href="donate.html" data-page="donate.html"><span class="heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><span>Donate</span></a>
+        <a href="about.html" data-page="about.html">Our story</a>
+        <a href="programs.html" data-page="programs.html">Programs</a>
+        <a href="stories.html" data-page="stories.html">The children</a>
+        <a href="impact.html" data-page="impact.html">Impact</a>
+        <a href="volunteer.html" data-page="volunteer.html">Get involved</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
+        <a class="btn btn-primary nav-cta" href="donate.html" data-page="donate.html">Donate</a>
       </nav>
     </div>
   </header>
 
-  <section class="page-hero">
-    <div class="container page-hero-inner">
-      <div>
-        <p class="breadcrumb reveal"><a href="index.html">Home</a> <span class="sep" aria-hidden="true">/</span> <span>The Children</span></p>
-        <p class="eyebrow reveal reveal-delay-1">The Children</p>
-        <h1 class="section-heading reveal reveal-delay-2" style="font-size:clamp(2.4rem,5.5vw,4.2rem);">Every smile has a <span class="accent">story behind it.</span></h1>
-        <p class="section-lead reveal reveal-delay-3">Behind every smile is a journey of courage. These are a few of the children who call Saanjh home &mdash; shared with love and respect.</p>
-      </div>
-      <div class="page-hero-visual reveal reveal-delay-2">
-        <div class="photo soft-rect">
-          <img src="https://images.pexels.com/photos/10023685/pexels-photo-10023685.jpeg?auto=compress&cs=tinysrgb&w=1000&h=850&fit=crop" alt="A group of happy children playing together in India." fetchpriority="high" decoding="async">
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="breadcrumb reveal"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span>The children</span></p>
+          <p class="kicker reveal reveal-delay-1"><span>Their stories</span>With love and respect</p>
+          <h1 class="reveal reveal-delay-2">Every smile has a <span class="accent">story behind it.</span></h1>
+          <p class="lead reveal reveal-delay-3">Behind every smile is a journey of courage. These are a few of the children who call Saanjh home &mdash; shared with their permission and with care.</p>
+          <div class="page-hero-meta reveal reveal-delay-3">
+            <span>Meera, 11</span>
+            <span>Rohan, 8</span>
+            <span>Priya, 14</span>
+            <span>Kabir, 10</span>
+          </div>
         </div>
-        <div class="page-hero-badge">Real stories. <span>Real futures.</span></div>
+        <div class="page-hero-media reveal reveal-delay-2">
+          <div class="photo">
+            <img src="https://images.pexels.com/photos/10023685/pexels-photo-10023685.jpeg?auto=compress&cs=tinysrgb&w=1000&h=1100&fit=crop" alt="A group of happy children playing together in India." fetchpriority="high" decoding="async">
+          </div>
+          <div class="page-hero-badge">Real stories. <span>Real futures.</span></div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="story-profile" id="meera">
-        <div class="story-profile-media reveal">
-          <img src="https://images.pexels.com/photos/18993974/pexels-photo-18993974.jpeg?auto=compress&cs=tinysrgb&w=900&h=1125&fit=crop" alt="A young girl smiling confidently." loading="lazy" decoding="async">
+    <section class="section">
+      <div class="container">
+        <div class="story-profile" id="meera">
+          <div class="story-profile-media reveal">
+            <img src="https://images.pexels.com/photos/18993974/pexels-photo-18993974.jpeg?auto=compress&cs=tinysrgb&w=900&h=1125&fit=crop" alt="A young girl smiling confidently." loading="lazy" decoding="async">
+            <span class="story-index">Story 01</span>
+          </div>
+          <div class="story-profile-copy reveal reveal-delay-1">
+            <span class="meta">Age 11 &middot; At Saanjh since 2020</span>
+            <h2>The girl who loves to learn.</h2>
+            <p>Meera arrived at Saanjh quiet and unsure, carrying more responsibility than any child should. She had missed school for years and did not believe she could catch up.</p>
+            <p>With patient tutoring, a steady routine, and a room full of encouragement, Meera found her confidence. Today she loves maths, helps younger children with their homework, and proudly says she wants to become a teacher.</p>
+            <p class="pull">&ldquo;When I grow up, I want to teach children like me &mdash; so they know they can <em>do anything.</em>&rdquo;</p>
+          </div>
         </div>
-        <div class="story-profile-content reveal reveal-delay-1">
-          <p class="eyebrow">Meera's Story</p>
-          <h2>The girl who loves to learn.</h2>
-          <span class="meta">Age 11 &bull; At Saanjh since 2020</span>
-          <p>Meera arrived at Saanjh quiet and unsure, carrying more responsibility than any child should. She had missed school for years and didn't believe she could catch up.</p>
-          <p>With patient tutoring, a steady routine, and a room full of encouragement, Meera found her confidence. Today she loves maths, helps younger children with their homework, and proudly says she wants to become a teacher.</p>
-          <p class="pull">"When I grow up, I want to teach children like me &mdash; so they know they can <em>do anything.</em>"</p>
-        </div>
-      </div>
 
-      <div class="story-profile reverse" id="rohan">
-        <div class="story-profile-media reveal">
-          <img src="https://images.pexels.com/photos/31539274/pexels-photo-31539274.jpeg?auto=compress&cs=tinysrgb&w=900&h=1125&fit=crop" alt="A cheerful boy smiling with friends." loading="lazy" decoding="async">
+        <div class="story-profile reverse" id="rohan">
+          <div class="story-profile-media reveal">
+            <img src="https://images.pexels.com/photos/31539274/pexels-photo-31539274.jpeg?auto=compress&cs=tinysrgb&w=900&h=1125&fit=crop" alt="A cheerful boy smiling with friends." loading="lazy" decoding="async">
+            <span class="story-index">Story 02</span>
+          </div>
+          <div class="story-profile-copy reveal reveal-delay-1">
+            <span class="meta">Age 8 &middot; At Saanjh since 2022</span>
+            <h2>Finding his laughter again.</h2>
+            <p>Rohan came to Saanjh after losing both his parents. He barely spoke and kept to himself, watching other children play from a distance.</p>
+            <p>It took time, gentle care, and a lot of football in the courtyard. Slowly, Rohan started to open up. The first time he laughed out loud, the whole home celebrated. Now he is the one who welcomes every new child with a big grin.</p>
+            <p class="pull">&ldquo;Rohan reminds us that healing does not rush. It just needs a <em>safe place.</em>&rdquo;</p>
+          </div>
         </div>
-        <div class="story-profile-content reveal reveal-delay-1">
-          <p class="eyebrow">Rohan's Story</p>
-          <h2>Finding his laughter again.</h2>
-          <span class="meta">Age 8 &bull; At Saanjh since 2022</span>
-          <p>Rohan came to Saanjh after losing both his parents. He barely spoke and kept to himself, watching other children play from a distance.</p>
-          <p>It took time, gentle care, and a lot of football in the courtyard. Slowly, Rohan started to open up. The first time he laughed out loud, the whole home celebrated. Now he's the one who welcomes every new child with a big grin.</p>
-          <p class="pull">"Rohan reminds us that healing doesn't rush. It just needs a <em>safe place.</em>"</p>
-        </div>
-      </div>
 
-      <div class="story-profile" id="priya">
-        <div class="story-profile-media reveal">
-          <img src="https://images.pexels.com/photos/37975499/pexels-photo-37975499.jpeg?auto=compress&cs=tinysrgb&w=900&h=1125&fit=crop&crop=faces,entropy" alt="A young child with a gentle hopeful smile." loading="lazy" decoding="async">
+        <div class="story-profile" id="priya">
+          <div class="story-profile-media reveal">
+            <img src="https://images.pexels.com/photos/37975499/pexels-photo-37975499.jpeg?auto=compress&cs=tinysrgb&w=900&h=1125&fit=crop&crop=faces,entropy" alt="A young child with a gentle hopeful smile." loading="lazy" decoding="async">
+            <span class="story-index">Story 03</span>
+          </div>
+          <div class="story-profile-copy reveal reveal-delay-1">
+            <span class="meta">Age 14 &middot; At Saanjh since 2019</span>
+            <h2>A future she chose herself.</h2>
+            <p>Priya always loved colour. She would draw on any scrap of paper she could find. At Saanjh, her caregivers noticed her talent and enrolled her in art classes through our life-skills programme.</p>
+            <p>Today, Priya's paintings hang in our common room. She is learning digital design, mentoring younger children, and dreaming of becoming a professional artist. For the first time, her future feels like hers to shape.</p>
+            <p class="pull">&ldquo;Art gave me a voice. Saanjh gave me the <em>courage</em> to use it.&rdquo;</p>
+          </div>
         </div>
-        <div class="story-profile-content reveal reveal-delay-1">
-          <p class="eyebrow">Priya's Story</p>
-          <h2>A future she chose herself.</h2>
-          <span class="meta">Age 14 &bull; At Saanjh since 2019</span>
-          <p>Priya always loved colours. She would draw on any scrap of paper she could find. At Saanjh, her caregivers noticed her talent and enrolled her in art classes through our life-skills program.</p>
-          <p>Today, Priya's paintings hang in our common room. She's learning digital design, mentoring younger kids, and dreaming of becoming a professional artist. For the first time, her future feels like hers to shape.</p>
-          <p class="pull">"Art gave me a voice. Saanjh gave me the <em>courage</em> to use it."</p>
-        </div>
-      </div>
 
-      <div class="story-profile reverse" id="kabir">
-        <div class="story-profile-media reveal">
-          <img src="https://images.pexels.com/photos/22691323/pexels-photo-22691323.jpeg?auto=compress&cs=tinysrgb&w=900&h=1125&fit=crop" alt="A joyful child dressed in traditional clothing." loading="lazy" decoding="async">
-        </div>
-        <div class="story-profile-content reveal reveal-delay-1">
-          <p class="eyebrow">Kabir's Story</p>
-          <h2>Small steps, big dreams.</h2>
-          <span class="meta">Age 10 &bull; At Saanjh since 2021</span>
-          <p>Kabir loves cricket, science, and asking "why" about everything. When he joined Saanjh, he struggled to keep up in school and often felt left behind.</p>
-          <p>With daily tutoring and a mentor who believed in him, Kabir's marks climbed &mdash; but more importantly, so did his confidence. He now dreams of becoming an engineer and building things that help people.</p>
-          <p class="pull">"I want to build something big one day. My didi here says I <em>already am.</em>"</p>
+        <div class="story-profile reverse" id="kabir">
+          <div class="story-profile-media reveal">
+            <img src="https://images.pexels.com/photos/22691323/pexels-photo-22691323.jpeg?auto=compress&cs=tinysrgb&w=900&h=1125&fit=crop" alt="A joyful child dressed in traditional clothing." loading="lazy" decoding="async">
+            <span class="story-index">Story 04</span>
+          </div>
+          <div class="story-profile-copy reveal reveal-delay-1">
+            <span class="meta">Age 10 &middot; At Saanjh since 2021</span>
+            <h2>Small steps, big dreams.</h2>
+            <p>Kabir loves cricket, science, and asking "why" about everything. When he joined Saanjh, he struggled to keep up in school and often felt left behind.</p>
+            <p>With daily tutoring and a mentor who believed in him, Kabir's marks climbed &mdash; but more importantly, so did his confidence. He now dreams of becoming an engineer and building things that help people.</p>
+            <p class="pull">&ldquo;I want to build something big one day. My didi here says I <em>already am.</em>&rdquo;</p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="cta-banner">
-    <div class="container cta-banner-inner">
-      <div>
-        <p class="eyebrow reveal">Be Part of Their Story</p>
-        <h2 class="section-heading reveal reveal-delay-1">You can change a child's <span style="font-style:italic;color:var(--marigold-soft)">tomorrow.</span></h2>
-        <p class="section-lead reveal reveal-delay-2">Sponsor a child, volunteer your time, or make a gift. Every act of kindness becomes part of someone's story.</p>
+    <section class="quote-band">
+      <div class="container">
+        <p class="kicker"><span>A note on privacy</span>Their stories, their choice</p>
+        <blockquote>We share these stories with permission and with care. Every child at Saanjh deserves privacy, dignity, and the right to tell their own story when they are ready.</blockquote>
+        <cite>Saanjh Child Protection Policy</cite>
       </div>
-      <div class="cta-banner-actions reveal reveal-delay-2">
-        <a class="btn btn-paper" href="donate.html">Sponsor a Child</a>
-        <a class="btn btn-outline-paper" href="volunteer.html">Volunteer</a>
+    </section>
+
+    <section class="cta">
+      <div class="cta-bg" aria-hidden="true">
+        <img src="https://images.pexels.com/photos/34770162/pexels-photo-34770162.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop" alt="" loading="lazy" decoding="async">
       </div>
-    </div>
-  </section>
+      <div class="container cta-inner">
+        <p class="kicker">Be part of their story</p>
+        <h2 class="display">You can change a child's <span class="accent">tomorrow.</span></h2>
+        <p class="lead">Sponsor a child, volunteer your time, or make a gift. Every act of kindness becomes part of someone's story.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="donate.html">Sponsor a child
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="btn btn-outline-light" href="volunteer.html">Volunteer</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-top">
         <div class="footer-brand">
           <a class="brand" href="index.html" aria-label="Saanjh home">
-            <span class="brand-mark" aria-hidden="true">S</span>
-            <span class="brand-text">
-              <span class="brand-name">Saan<span>jh</span></span>
-              <span class="brand-tag">A Children's Home</span>
+            <span class="brand-sun" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="16" cy="16" r="5"/><path d="M16 2v3M16 27v3M2 16h3M27 16h3M6.1 6.1l2.2 2.2M23.7 23.7l2.2 2.2M25.9 6.1l-2.2 2.2M8.3 23.7l-2.2 2.2"/></svg>
             </span>
+            <span class="brand-word">saanjh</span>
           </a>
           <p class="footer-about">Saanjh is a children's home in Jaipur, India. We provide love, safety, education, and a true sense of belonging to children who need it most.</p>
           <div class="footer-socials" aria-label="Social links">
@@ -144,20 +165,57 @@
             <a href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"/></svg></a>
           </div>
         </div>
-        <div class="footer-col"><h4>Our Home</h4><ul class="footer-links"><li><a href="about.html">Our Story</a></li><li><a href="programs.html">Our Programs</a></li><li><a href="stories.html">The Children</a></li><li><a href="impact.html">Our Impact</a></li></ul></div>
-        <div class="footer-col"><h4>Get Involved</h4><ul class="footer-links"><li><a href="donate.html">Sponsor a Child</a></li><li><a href="donate.html#ways-to-give">Ways to Give</a></li><li><a href="volunteer.html">Volunteer</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
-        <div class="footer-col"><h4>Visit Us</h4><ul class="footer-links footer-contact">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Saanjh Children's Home<br>Vaishali Nagar, Jaipur<br>Rajasthan 302021, India</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg><span>+91 98765 43210</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 6-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><span>hello@saanjh.home</span></li>
-        </ul></div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="stories.html">The children</a></li>
+            <li><a href="impact.html">Our impact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get involved</h4>
+          <ul class="footer-links">
+            <li><a href="donate.html">Sponsor a child</a></li>
+            <li><a href="donate.html#ways-to-give">Ways to give</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit us</h4>
+          <ul class="footer-links footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Saanjh Children's Home<br>Vaishali Nagar, Jaipur<br>Rajasthan 302021, India</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg>
+              <a href="tel:+919876543210">+91 98765 43210</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 6-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+              <a href="mailto:hello@saanjh.home">hello@saanjh.home</a>
+            </li>
+          </ul>
+        </div>
       </div>
+
       <div class="footer-bottom">
         <p>&copy; 2026 Saanjh Children's Home. Made with care for every child.</p>
-        <div class="footer-bottom-links"><a href="contact.html">Contact</a><a href="donate.html">Donate</a></div>
+        <div class="footer-bottom-links">
+          <a href="contact.html">Contact</a>
+          <a href="donate.html">Donate</a>
+        </div>
       </div>
     </div>
+    <div class="footer-word" aria-hidden="true">saanjh</div>
   </footer>
-  <script src="main.js"></script>
+
+  <script src="main.js?v=3"></script>
 </body>
 </html>

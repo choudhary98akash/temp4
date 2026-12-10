@@ -4,168 +4,187 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Volunteer with Saanjh Children's Home in Jaipur. Teach, mentor, or spend time with children and make a real difference.">
+  <meta name="theme-color" content="#171233">
   <title>Get Involved — Saanjh Children's Home</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
   <header class="site-header" id="site-header">
     <div class="container nav-bar">
       <a class="brand" href="index.html" aria-label="Saanjh home">
-        <span class="brand-mark" aria-hidden="true">S</span>
-        <span class="brand-text">
-          <span class="brand-name">Saan<span>jh</span></span>
-          <span class="brand-tag">A Children's Home</span>
+        <span class="brand-sun" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="16" cy="16" r="5"/><path d="M16 2v3M16 27v3M2 16h3M27 16h3M6.1 6.1l2.2 2.2M23.7 23.7l2.2 2.2M25.9 6.1l-2.2 2.2M8.3 23.7l-2.2 2.2"/></svg>
         </span>
+        <span class="brand-word">saanjh</span>
       </a>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
         <span></span><span></span><span></span>
       </button>
       <nav class="nav-links" id="main-nav" aria-label="Primary navigation">
         <a href="index.html" data-page="index.html">Home</a>
-        <a href="about.html" data-page="about.html">Our Story</a>
-        <a href="programs.html" data-page="programs.html">Our Programs</a>
-        <a href="stories.html" data-page="stories.html">The Children</a>
-        <a href="impact.html" data-page="impact.html">Our Impact</a>
-        <a href="volunteer.html" data-page="volunteer.html">Get Involved</a>
-        <a class="btn btn-donate nav-cta" href="donate.html" data-page="donate.html"><span class="heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><span>Donate</span></a>
+        <a href="about.html" data-page="about.html">Our story</a>
+        <a href="programs.html" data-page="programs.html">Programs</a>
+        <a href="stories.html" data-page="stories.html">The children</a>
+        <a href="impact.html" data-page="impact.html">Impact</a>
+        <a href="volunteer.html" data-page="volunteer.html">Get involved</a>
+        <a href="contact.html" data-page="contact.html">Contact</a>
+        <a class="btn btn-primary nav-cta" href="donate.html" data-page="donate.html">Donate</a>
       </nav>
     </div>
   </header>
 
-  <section class="page-hero">
-    <div class="container page-hero-inner">
-      <div>
-        <p class="breadcrumb reveal"><a href="index.html">Home</a> <span class="sep" aria-hidden="true">/</span> <span>Get Involved</span></p>
-        <p class="eyebrow reveal reveal-delay-1">Get Involved</p>
-        <h1 class="section-heading reveal reveal-delay-2" style="font-size:clamp(2.4rem,5.5vw,4.2rem);">Bring your time.<br>Leave a <span class="accent">little light.</span></h1>
-        <p class="section-lead reveal reveal-delay-3">You don't need to change the whole world. Just show up for one child. Teach a lesson, share a skill, play a game &mdash; the smallest moments can mean the most.</p>
-      </div>
-      <div class="page-hero-visual reveal reveal-delay-2">
-        <div class="photo soft-rect">
-          <img src="https://images.pexels.com/photos/34770162/pexels-photo-34770162.jpeg?auto=compress&cs=tinysrgb&w=1000&h=850&fit=crop" alt="A smiling child in a colorful Indian street, full of warmth and joy." fetchpriority="high" decoding="async">
-        </div>
-        <div class="page-hero-badge">Your time is a <span>gift.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-intro centered">
-        <p class="eyebrow eyebrow-center reveal">Ways to Help</p>
-        <h2 class="section-heading reveal reveal-delay-1">There are many ways to <span class="accent">show up.</span></h2>
-        <p class="section-lead center reveal reveal-delay-2">Whether you have an hour a week or a professional skill to share, there's a place for you at Saanjh.</p>
-      </div>
-      <div class="involve-grid">
-        <div class="involve-card reveal">
-          <div class="icon terra" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/></svg></div>
-          <h3>Teach &amp; mentor</h3>
-          <p>Help children with homework, teach English, computers, art, or music. Your knowledge can open a door that stays open forever.</p>
-        </div>
-        <div class="involve-card reveal reveal-delay-1">
-          <div class="icon gold" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
-          <h3>Spend time &amp; play</h3>
-          <p>Sometimes the best gift is simply being there. Play games, read stories, celebrate birthdays, or just share an evening at Saanjh.</p>
-        </div>
-        <div class="involve-card reveal reveal-delay-2">
-          <div class="icon leaf" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
-          <h3>Skills &amp; support</h3>
-          <p>Are you a doctor, designer, counsellor, or professional? Your skills can help us care for children better and run Saanjh stronger.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section-warm">
-    <div class="container form-layout">
-      <div class="form-card reveal">
-        <p class="eyebrow">Volunteer Form</p>
-        <h2>Come be part of Saanjh</h2>
-        <p>Tell us a little about yourself and how you'd like to help. We'll get back to you with the next steps.</p>
-        <form data-demo="true" data-success="Thank you for reaching out! This is a demo form &mdash; in a live site, our team would get back to you soon.">
-          <div class="field-row">
-            <div class="field">
-              <label for="v-name">Full name</label>
-              <input type="text" id="v-name" name="name" placeholder="Your name" required>
-            </div>
-            <div class="field">
-              <label for="v-email">Email address</label>
-              <input type="email" id="v-email" name="email" placeholder="you@example.com" required>
-            </div>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero-grid">
+        <div>
+          <p class="breadcrumb reveal"><a href="index.html">Home</a><span class="sep" aria-hidden="true">/</span><span>Get involved</span></p>
+          <p class="kicker reveal reveal-delay-1"><span>Volunteer</span>Bring your time</p>
+          <h1 class="reveal reveal-delay-2">Bring your time. Leave a <span class="accent">little light.</span></h1>
+          <p class="lead reveal reveal-delay-3">You do not need to change the whole world. Just show up for one child. Teach a lesson, share a skill, play a game &mdash; the smallest moments can mean the most.</p>
+          <div class="page-hero-meta reveal reveal-delay-3">
+            <span>Flexible hours</span>
+            <span>Individuals &amp; groups</span>
+            <span>Jaipur</span>
           </div>
-          <div class="field-row">
-            <div class="field">
-              <label for="v-phone">Phone number</label>
-              <input type="tel" id="v-phone" name="phone" placeholder="+91 ...">
-            </div>
-            <div class="field">
-              <label for="v-interest">How would you like to help?</label>
-              <select id="v-interest" name="interest">
-                <option value="teach">Teach or tutor</option>
-                <option value="mentor">Mentor a child</option>
-                <option value="activities">Activities &amp; play</option>
-                <option value="professional">Professional skills</option>
-                <option value="events">Events &amp; celebrations</option>
-                <option value="other">Something else</option>
-              </select>
-            </div>
-          </div>
-          <div class="field">
-            <label for="v-message">Tell us a bit about yourself</label>
-            <textarea id="v-message" name="message" rows="5" placeholder="What would you like to do, and when are you available?"></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">Send Volunteer Request (Demo)</button>
-          <p class="form-note">This is a demo form for presentation. No data is stored or sent.</p>
-          <div class="form-feedback" aria-live="polite"></div>
-        </form>
-      </div>
-
-      <div class="info-stack reveal reveal-delay-1">
-        <div class="info-card">
-          <p class="eyebrow">Good to Know</p>
-          <h3>What volunteering looks like</h3>
-          <ul class="info-list">
-            <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><span><strong>Flexible time.</strong> Weekdays, weekends, or special events &mdash; we work around your schedule.</span></li>
-            <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span><strong>For individuals &amp; groups.</strong> Come alone, with friends, or as a team from your workplace.</span></li>
-            <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span><strong>In Jaipur.</strong> Visits happen at our home in Vaishali Nagar, in a safe and welcoming environment.</span></li>
-          </ul>
         </div>
-        <div class="info-card" style="background:var(--leaf);color:#fff;border-color:transparent;">
-          <h3 style="color:#fff;">Not sure where to start?</h3>
-          <p style="color:rgba(255,255,255,0.88);">That's perfectly okay. Send us a message and we'll help you find a way to contribute that feels right for you.</p>
-          <a class="btn btn-marigold" href="contact.html" style="margin-top:20px;">Talk to Us</a>
+        <div class="page-hero-media reveal reveal-delay-2">
+          <div class="photo">
+            <img src="https://images.pexels.com/photos/34770162/pexels-photo-34770162.jpeg?auto=compress&cs=tinysrgb&w=1000&h=1100&fit=crop" alt="A smiling child in a colourful Indian street, full of warmth and joy." fetchpriority="high" decoding="async">
+          </div>
+          <div class="page-hero-badge">Your time is a <span>gift.</span></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="cta-banner">
-    <div class="container cta-banner-inner">
-      <div>
-        <p class="eyebrow reveal">Every Hand Helps</p>
-        <h2 class="section-heading reveal reveal-delay-1">You don't need much.<br>Just a <span style="font-style:italic;color:var(--marigold-soft)">willing heart.</span></h2>
-        <p class="section-lead reveal reveal-delay-2">The children of Saanjh don't need perfect volunteers. They need kind, consistent people who show up.</p>
+    <section class="section">
+      <div class="container">
+        <div class="section-head center">
+          <div class="reveal">
+            <p class="kicker"><span>Ways to help</span>Show up</p>
+            <h2 class="display">There are many ways to <span class="accent">show up.</span></h2>
+          </div>
+          <p class="lead reveal reveal-delay-1">Whether you have an hour a week or a professional skill to share, there is a place for you at Saanjh.</p>
+        </div>
+
+        <div class="involve-grid">
+          <div class="involve-card reveal">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M8 7h6"/></svg></span>
+            <h3>Teach &amp; mentor</h3>
+            <p>Help children with homework, teach English, computers, art, or music. Your knowledge can open a door that stays open forever.</p>
+          </div>
+          <div class="involve-card reveal reveal-delay-1">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></span>
+            <h3>Spend time &amp; play</h3>
+            <p>Sometimes the best gift is simply being there. Play games, read stories, celebrate birthdays, or just share an evening at Saanjh.</p>
+          </div>
+          <div class="involve-card reveal reveal-delay-2">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+            <h3>Skills &amp; support</h3>
+            <p>Are you a doctor, designer, counsellor, or professional? Your skills can help us care for children better and run Saanjh stronger.</p>
+          </div>
+        </div>
       </div>
-      <div class="cta-banner-actions reveal reveal-delay-2">
-        <a class="btn btn-donate" href="donate.html"><span class="heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span><span>Donate Instead</span></a>
-        <a class="btn btn-outline-paper" href="contact.html">Ask a Question</a>
+    </section>
+
+    <section class="section section-surface">
+      <div class="container form-layout">
+        <div class="form-card reveal">
+          <span class="eyebrow">Volunteer form</span>
+          <h2>Come be part of Saanjh</h2>
+          <p>Tell us a little about yourself and how you would like to help. We will get back to you with the next steps.</p>
+          <form data-demo="true" data-success="Thank you for reaching out! This is a demo form — in a live site, our team would get back to you soon.">
+            <div class="field-row">
+              <div class="field">
+                <label for="v-name">Full name</label>
+                <input type="text" id="v-name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="field">
+                <label for="v-email">Email address</label>
+                <input type="email" id="v-email" name="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="v-phone">Phone number</label>
+                <input type="tel" id="v-phone" name="phone" placeholder="+91 ...">
+              </div>
+              <div class="field">
+                <label for="v-interest">How would you like to help?</label>
+                <select id="v-interest" name="interest">
+                  <option value="teach">Teach or tutor</option>
+                  <option value="mentor">Mentor a child</option>
+                  <option value="activities">Activities &amp; play</option>
+                  <option value="professional">Professional skills</option>
+                  <option value="events">Events &amp; celebrations</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="v-message">Tell us a bit about yourself</label>
+              <textarea id="v-message" name="message" rows="5" placeholder="What would you like to do, and when are you available?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send volunteer request (demo)</button>
+            <p class="form-note">This is a demo form for presentation. No data is stored or sent.</p>
+            <div class="form-feedback" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="info-stack reveal reveal-delay-1">
+          <div class="info-card">
+            <span class="eyebrow">Good to know</span>
+            <h3>What volunteering looks like</h3>
+            <ul class="info-list">
+              <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><span><strong>Flexible time.</strong> Weekdays, weekends, or special events &mdash; we work around your schedule.</span></li>
+              <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span><strong>For individuals &amp; groups.</strong> Come alone, with friends, or as a team from your workplace.</span></li>
+              <li><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><span><strong>In Jaipur.</strong> Visits happen at our home in Vaishali Nagar, in a safe and welcoming environment.</span></li>
+            </ul>
+          </div>
+
+          <div class="info-card dark">
+            <h3>Not sure where to start?</h3>
+            <p>That is perfectly okay. Send us a message and we will help you find a way to contribute that feels right for you.</p>
+            <a class="btn btn-primary" href="contact.html" style="margin-top:18px;">Talk to us</a>
+          </div>
+
+          <div class="visit-card">
+            <h3>Before you visit</h3>
+            <p>For the children's safety and routine, all visits are planned in advance. Reach out first and we will find a time that works well for everyone.</p>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section class="cta">
+      <div class="cta-bg" aria-hidden="true">
+        <img src="https://images.pexels.com/photos/10023685/pexels-photo-10023685.jpeg?auto=compress&cs=tinysrgb&w=1600&h=900&fit=crop" alt="" loading="lazy" decoding="async">
+      </div>
+      <div class="container cta-inner">
+        <p class="kicker">Every hand helps</p>
+        <h2 class="display">You do not need much. Just a <span class="accent">willing heart.</span></h2>
+        <p class="lead">The children of Saanjh do not need perfect volunteers. They need kind, consistent people who show up.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="donate.html">Donate instead</a>
+          <a class="btn btn-outline-light" href="contact.html">Ask a question</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
+      <div class="footer-top">
         <div class="footer-brand">
           <a class="brand" href="index.html" aria-label="Saanjh home">
-            <span class="brand-mark" aria-hidden="true">S</span>
-            <span class="brand-text">
-              <span class="brand-name">Saan<span>jh</span></span>
-              <span class="brand-tag">A Children's Home</span>
+            <span class="brand-sun" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="16" cy="16" r="5"/><path d="M16 2v3M16 27v3M2 16h3M27 16h3M6.1 6.1l2.2 2.2M23.7 23.7l2.2 2.2M25.9 6.1l-2.2 2.2M8.3 23.7l-2.2 2.2"/></svg>
             </span>
+            <span class="brand-word">saanjh</span>
           </a>
           <p class="footer-about">Saanjh is a children's home in Jaipur, India. We provide love, safety, education, and a true sense of belonging to children who need it most.</p>
           <div class="footer-socials" aria-label="Social links">
@@ -174,20 +193,57 @@
             <a href="https://www.youtube.com/" aria-label="YouTube" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor" stroke="none"/></svg></a>
           </div>
         </div>
-        <div class="footer-col"><h4>Our Home</h4><ul class="footer-links"><li><a href="about.html">Our Story</a></li><li><a href="programs.html">Our Programs</a></li><li><a href="stories.html">The Children</a></li><li><a href="impact.html">Our Impact</a></li></ul></div>
-        <div class="footer-col"><h4>Get Involved</h4><ul class="footer-links"><li><a href="donate.html">Sponsor a Child</a></li><li><a href="donate.html#ways-to-give">Ways to Give</a></li><li><a href="volunteer.html">Volunteer</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
-        <div class="footer-col"><h4>Visit Us</h4><ul class="footer-links footer-contact">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Saanjh Children's Home<br>Vaishali Nagar, Jaipur<br>Rajasthan 302021, India</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg><span>+91 98765 43210</span></li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 6-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg><span>hello@saanjh.home</span></li>
-        </ul></div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">Our story</a></li>
+            <li><a href="programs.html">Programs</a></li>
+            <li><a href="stories.html">The children</a></li>
+            <li><a href="impact.html">Our impact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get involved</h4>
+          <ul class="footer-links">
+            <li><a href="donate.html">Sponsor a child</a></li>
+            <li><a href="donate.html#ways-to-give">Ways to give</a></li>
+            <li><a href="volunteer.html">Volunteer</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Visit us</h4>
+          <ul class="footer-links footer-contact">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Saanjh Children's Home<br>Vaishali Nagar, Jaipur<br>Rajasthan 302021, India</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.11 4.14 2 2 0 0 1 3.09 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.98.72 2.92a2 2 0 0 1-.45 2.11L7.09 10a16 16 0 0 0 6.91 6.91l1.27-1.27a2 2 0 0 1 2.11-.45c.94.35 1.92.59 2.92.72A2 2 0 0 1 22 17.92z"/></svg>
+              <a href="tel:+919876543210">+91 98765 43210</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 6-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+              <a href="mailto:hello@saanjh.home">hello@saanjh.home</a>
+            </li>
+          </ul>
+        </div>
       </div>
+
       <div class="footer-bottom">
         <p>&copy; 2026 Saanjh Children's Home. Made with care for every child.</p>
-        <div class="footer-bottom-links"><a href="contact.html">Contact</a><a href="donate.html">Donate</a></div>
+        <div class="footer-bottom-links">
+          <a href="contact.html">Contact</a>
+          <a href="donate.html">Donate</a>
+        </div>
       </div>
     </div>
+    <div class="footer-word" aria-hidden="true">saanjh</div>
   </footer>
-  <script src="main.js"></script>
+
+  <script src="main.js?v=3"></script>
 </body>
 </html>
